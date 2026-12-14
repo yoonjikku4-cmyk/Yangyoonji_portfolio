@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yang Yoonji Portfolio</title>
+<meta name="description" content="양윤지 디자인 포트폴리오. UX/UI, 3D 애니메이션과 웹게임, 3D 프로모션 작업을 소개합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+/* Layout idea: one long scroll. Huge wordmark opener, then four alternating case-study rows with a swipe gallery each, then profile and contact. Round corners everywhere, echoing the smile. */
+:root{--bg:#f4f4f4;--ink:#0b0b0b;--mute:#5d5d5d;--line:#dcdcdc;--blue:#1a6fa8;--card:#ffffff;
+--logo:"Archivo",system-ui,sans-serif;--display:"Pretendard",system-ui,-apple-system,sans-serif;--body:"Pretendard",system-ui,-apple-system,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(244,244,244,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-family:var(--logo);font-weight:800;letter-spacing:.02em;text-decoration:none;font-size:17px}
+.brand b{color:var(--blue);font-weight:800}
+.top nav{display:flex;gap:26px}
+.smile{text-decoration:none;font-family:var(--display);font-weight:500;font-size:15px;position:relative;padding-bottom:8px}
+.smile::after{content:"";position:absolute;left:10%;right:10%;bottom:0;height:7px;border-bottom:2.5px solid var(--blue);border-radius:0 0 60% 60%;transform:scaleX(0);transition:transform .25s}
+.smile:hover::after,.smile:focus-visible::after{transform:scaleX(1)}
+</style>
+<header class="top"><div class="in">
+  <a class="brand" href="#top">YANG Y<b>OO</b>NJI</a>
+  <nav aria-label="메뉴"><a class="smile" href="#work">Work</a><a class="smile" href="#about">About</a><a class="smile" href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{max-width:1200px;margin:0 auto;padding:72px 24px 88px;display:grid;grid-template-columns:1fr;gap:40px}
+.mark{margin:0;font-family:var(--logo);font-weight:800;line-height:.93;letter-spacing:-.02em;font-size:clamp(68px,15vw,188px)}
+.mark span{display:block}
+.mark .oo{display:inline-block;position:relative;color:var(--blue)}
+.mark .eyes{display:inline-block;width:1.58em;height:.72em;vertical-align:baseline;overflow:visible}
+.eyes .e{transform-box:fill-box;transform-origin:center;transition:transform .12s}
+.eyes.blink .e{transform:scaleY(.08)}
+.eyes .sq{opacity:0;transition:opacity .15s}
+.eyes circle{transition:opacity .15s}
+.mark:hover .eyes circle,.mark.happy .eyes circle{opacity:0}
+.mark:hover .eyes .sq,.mark.happy .eyes .sq{opacity:1}
+.mark .sm{position:absolute;left:14%;width:72%;top:100%;margin-top:.02em;overflow:visible;transform-origin:50% 0;transition:transform .3s}
+.mark{cursor:pointer}
+.hero-row{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-end;justify-content:space-between;padding-top:28px}
+.tag{font-family:var(--display);font-weight:500;font-size:15px;color:var(--mute)}
+.lead{margin:0;max-width:22em;font-size:clamp(20px,2.4vw,28px);line-height:1.5;font-weight:500;text-wrap:balance}
+.lead em{font-style:normal;color:var(--blue)}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:2px;font-size:14px;color:var(--mute)}
+</style>
+<main id="top">
+<section class="hero">
+  <h1 class="mark" aria-label="Yang Yoonji">
+    <span>YANG</span>
+    <span>Y<span class="oo"><svg class="eyes" viewBox="0 0 158 72" aria-hidden="true"><g class="e" data-cx="40"><circle cx="40" cy="36" r="26.5" fill="none" stroke="#1a6fa8" stroke-width="17"/><circle cx="40" cy="36" r="18" fill="#fff"/><circle class="pu" cx="40" cy="36" r="11" fill="#0b0b0b"/><circle class="hl" cx="36.5" cy="32.5" r="3.6" fill="#fff"/><path class="sq" d="M18 47 Q40 17 62 47" fill="none" stroke="#1a6fa8" stroke-width="15" stroke-linecap="round"/></g><g class="e" data-cx="118"><circle cx="118" cy="36" r="26.5" fill="none" stroke="#1a6fa8" stroke-width="17"/><circle cx="118" cy="36" r="18" fill="#fff"/><circle class="pu" cx="118" cy="36" r="11" fill="#0b0b0b"/><circle class="hl" cx="114.5" cy="32.5" r="3.6" fill="#fff"/><path class="sq" d="M96 47 Q118 17 140 47" fill="none" stroke="#1a6fa8" stroke-width="15" stroke-linecap="round"/></g></svg><svg class="sm" viewBox="0 0 100 30" aria-hidden="true"><path d="M2 4 Q50 40 98 4" fill="none" stroke="#1a6fa8" stroke-width="7" stroke-linecap="round"/></svg></span>NJI</span>
+  </h1>
+  <div class="hero-row">
+    <p class="lead">시각과 아이디어로 소소한 <em>웃음</em>을 주는 디자이너, 양윤지입니다.</p>
+    <ul class="facts">
+      <li class="tag">Make You Smile!</li>
+      <li>UX/UI · 캐릭터 · 3D 모션</li>
+      <li>건국대학교 글로컬캠퍼스 시각영상디자인학과 · 2027.02 졸업 예정</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.work{max-width:1200px;margin:0 auto;padding:0 24px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.f{font:500 14px var(--display);padding:6px 16px;border-radius:99px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
+.f.on,.f:hover{background:var(--ink);color:#fff}
+.cover img{transition:transform .6s}.cover:hover img{transform:scale(1.05)}
+.sec-h{flex-wrap:wrap;display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:2px solid var(--ink);padding-top:16px;margin-bottom:48px}
+.sec-h h2{margin:0;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+.sec-h span{font-family:var(--display);font-size:14px;color:var(--mute)}
+.proj{margin-bottom:112px;--a:var(--blue)}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
+.proj:nth-child(even) .row{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.proj:nth-child(even) .cover{order:2}
+.cover{aspect-ratio:4/5;border-radius:36px;overflow:hidden;background:var(--a)}
+.cover img{width:100%;height:100%;object-fit:cover}
+.num{font-family:var(--display);font-weight:800;font-size:15px;color:var(--a);letter-spacing:.08em}
+.proj h3{margin:6px 0 4px;font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.02em}
+#sony h3{font-size:clamp(28px,4.6vw,56px);white-space:nowrap}
+.kor{margin:0 0 20px;color:var(--mute);font-size:15px}
+.pill{display:inline-block;padding:4px 14px;border-radius:99px;background:var(--a);color:#fff;font-size:13px;font-weight:700;margin-bottom:18px}
+.desc{margin:0 0 26px;max-width:34em;font-size:17px}
+.meta{margin:0 0 26px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+.meta dt{color:var(--mute)}.meta dd{margin:0;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:11px 22px;border-radius:99px;border:2px solid var(--ink);transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:#fff}
+@media (max-width:820px){.row,.proj:nth-child(even) .row{grid-template-columns:1fr;gap:28px}.proj:nth-child(even) .cover{order:0}.cover{aspect-ratio:1/1;border-radius:28px}.proj{margin-bottom:84px}}
+</style>
+<section class="work" id="work">
+  <div class="sec-h"><h2>Selected Work</h2><div class="filters" role="group" aria-label="프로젝트 필터"><button type="button" class="f on" data-f="all" aria-pressed="true">전체</button><button type="button" class="f" data-f="ux" aria-pressed="false">UX/UI</button><button type="button" class="f" data-f="anim" aria-pressed="false">Animation &amp; Game</button><button type="button" class="f" data-f="promo" aria-pressed="false">Promotion</button></div></div>
+
+  <article class="proj" id="ono" data-cat="ux" style="--a:#1fa857">
+    <div class="row">
+      <div class="cover"><img src="img/hero-ono.jpg" alt="OnO 앱 화면 목업" width="820" height="1034"></div>
+      <div>
+        <div class="num">01</div>
+        <h3>OnO</h3>
+        <p class="kor">오앤오</p>
+        <span class="pill">UX/UI</span>
+        <p class="desc">AI 필터 기술로 나에게 어울리는 안경을 온라인에서 시착해 보는 아이웨어 쇼핑 어플리케이션입니다. 어렵고 번거롭던 안경 구매를 편리하게 만들었습니다.</p>
+        <dl class="meta"><dt>기간</dt><dd>2026.01 – 2026.11</dd><dt>기여도</dt><dd>기획, UX/UI, 캐릭터, 홍보 영상</dd><dt>프로그램</dt><dd>Figma, Ps, Ai, Ae</dd></dl>
+        <a class="btn" href="https://yoonji0110-cmd.github.io/OnO/" target="_blank" rel="noopener">웹캠 시착 체험하기 ↗</a>
+      </div>
+    </div>
+    <div class="gal" data-label="OnO 작업 이미지"></div>
+  </article>
+
+  <article class="proj" id="elite" data-cat="ux" style="--a:#d4202e">
+    <div class="row">
+      <div class="cover"><img src="img/hero-elite.jpg" alt="Elite 앱 화면 목업" width="820" height="1034" loading="lazy"></div>
+      <div>
+        <div class="num">02</div>
+        <h3>Elite</h3>
+        <p class="kor">엘리트</p>
+        <span class="pill">UX/UI</span>
+        <p class="desc">20대 이상 성인 학습자를 위한 소액 학습 어플리케이션입니다. 학습 정보를 모으고 선생님과 소통하는 게시판, AI 학습 도우미 ‘엘리’, 교재 구매와 대여까지 담았습니다.</p>
+        <dl class="meta"><dt>기간</dt><dd>2025.08 – 2025.12</dd><dt>기여도</dt><dd>기획, UX/UI, 캐릭터</dd><dt>프로그램</dt><dd>Figma, Ps, Ai</dd><dt>특허출원번호</dt><dd>10-2026-0056428</dd></dl>
+      </div>
+    </div>
+    <div class="gal" data-label="Elite 작업 이미지"></div>
+  </article>
+
+  <article class="proj" id="duck" data-cat="anim" style="--a:#e8782a">
+    <div class="row">
+      <div class="cover"><img src="img/hero-duck.jpg" alt="Duck to Chik! 주인공 덕키" width="820" height="1034" loading="lazy"></div>
+      <div>
+        <div class="num">03</div>
+        <h3>Duck to Chik!</h3>
+        <p class="kor">덕 투 칙</p>
+        <span class="pill">Animation &amp; Game</span>
+        <p class="desc">2030세대의 SNS 인정욕구를 과장해, 바꿀 수 없는 천성을 바꾸려는 오리의 이야기를 만들었습니다. 3D 애니메이션과 웹게임으로 플레이어가 자신의 본모습을 다시 바라보게 합니다.</p>
+        <dl class="meta"><dt>기간</dt><dd>2026.01 – 2026.11</dd><dt>기여도</dt><dd>기획, 3D 애니메이션, 캐릭터, 웹게임</dd><dt>프로그램</dt><dd>Ps, Ai, Ae, Cinema 4D, Blender</dd><dt>러닝타임</dt><dd>01:15</dd></dl>
+      </div>
+    </div>
+    <div class="gal" data-label="Duck to Chik! 작업 이미지"></div>
+  </article>
+
+  <article class="proj" id="sony" data-cat="promo" style="--a:#1a6fa8">
+    <div class="row">
+      <div class="cover" style="background:#080808"><img src="img/hero-sony.jpg" alt="LinkBuds S 3D 이어버드 컬러 렌더링" width="820" height="1034" loading="lazy"></div>
+      <div>
+        <div class="num">04</div>
+        <h3>SONY LinkBuds S</h3>
+        <p class="kor">소니 링크버즈 S</p>
+        <span class="pill">Promotion</span>
+        <p class="desc">친환경 이어폰 LinkBuds S의 색상, 생김새, 사운드를 시각적으로 표현한 쇼츠 형식의 3D 프로모션 영상입니다. “자신의 컬러로 색다른 사운드를 체험하자!”라는 메시지를 담았습니다.</p>
+        <dl class="meta"><dt>기간</dt><dd>2025.05 – 2025.06</dd><dt>기여도</dt><dd>3D 프로모션</dd><dt>프로그램</dt><dd>Blender, Ae</dd><dt>러닝타임</dt><dd>0:30</dd></dl>
+      </div>
+    </div>
+    <div class="gal" data-label="LinkBuds S 작업 이미지"></div>
+  </article>
+</section>
+
+<style>
+.gal{margin-top:44px}
+.gal-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:13px;color:var(--mute);font-family:var(--display)}
+.gal-btns{display:flex;gap:8px}
+.gal-btns button{width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:transparent;font-size:18px;line-height:1;cursor:pointer;color:var(--ink);transition:background .2s,color .2s}
+.gal-btns button:hover{background:var(--ink);color:#fff}
+.scroller{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin}
+.scroller>figure{margin:0;flex:0 0 auto;width:min(82vw,760px);min-width:0;scroll-snap-align:start}
+.scroller img{width:100%;height:auto;border-radius:18px;border:1px solid rgba(0,0,0,.08);cursor:zoom-in;background:#fff}
+.scroller figcaption{margin-top:8px;font-size:13px;color:var(--mute);font-family:var(--display)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:12px}
+</style>
+
+<style>
+.about{max-width:1200px;margin:0 auto;padding:0 24px 112px}
+.ab{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px;align-items:start}
+.ph{width:100%;max-width:242px;aspect-ratio:1/1;border-radius:50%;object-fit:cover;box-shadow:0 14px 30px rgba(0,0,0,.14)}
+.ab h3{margin:0 0 14px;font-family:var(--display);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.blk{margin-bottom:38px}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tl li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.tl time{font-family:var(--display);font-weight:500;color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{padding:6px 18px;border-radius:99px;border:2px solid var(--ink);font-family:var(--display);font-weight:500;font-size:14px}
+@media (max-width:820px){.ab{grid-template-columns:1fr;gap:32px}.ph{max-width:220px}.tl li{grid-template-columns:84px 1fr}}
+</style>
+<section class="about" id="about">
+  <div class="sec-h"><h2>About</h2><span>Yang Yoonji · 양윤지</span></div>
+  <div class="ab">
+    <img class="ph" src="img/portrait.jpg" alt="양윤지 프로필 사진" width="242" height="242" loading="lazy">
+    <div>
+      <div class="blk"><h3>Education</h3>
+        <ul class="tl">
+          <li><time>2022.02</time><span>서울세종고등학교 졸업</span></li>
+          <li><time>2023.03</time><span>건국대학교 글로컬캠퍼스 시각영상디자인학과 입학</span></li>
+          <li><time>2027.02</time><span>건국대학교 글로컬캠퍼스 시각영상디자인학과 졸업 예정</span></li>
+        </ul></div>
+      <div class="blk"><h3>Certificates</h3>
+        <ul class="tl">
+          <li><time>2023.05</time><span>GTQ 그래픽기술자격 3급</span></li>
+          <li><time>2023.06</time><span>GTQ 일러스트 3급</span></li>
+          <li><time>2025.04</time><span>Excel 2016 Expert</span></li>
+          <li><time>2025.06</time><span>PowerPoint 2016</span></li>
+        </ul></div>
+      <div class="blk"><h3>Skills</h3>
+        <ul class="chips"><li>Figma</li><li>Photoshop</li><li>Illustrator</li><li>After Effects</li><li>Cinema 4D</li><li>Blender</li><li>MS Office</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ink);color:#fff;border-radius:48px 48px 0 0;padding:96px 24px 40px}
+.contact .in{max-width:1200px;margin:0 auto}
+.contact h2{margin:0 0 28px;font-family:var(--display);font-weight:800;font-size:clamp(44px,9vw,120px);line-height:1;letter-spacing:-.02em}
+.mail{display:inline-block;margin-top:34px;font-family:var(--display);font-weight:500;font-size:clamp(20px,3vw,32px);color:#fff;text-decoration:none;border-bottom:2px solid #5db4ec;padding-bottom:4px;word-break:break-all}
+.contact p{margin:0;color:#b9b9b9}
+.copy{margin-left:14px;vertical-align:middle;font:500 14px var(--display);padding:7px 18px;border-radius:99px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.copy:hover{background:#fff;color:var(--ink)}
+.foot{margin-top:88px;font-size:13px;color:#8a8a8a;font-family:var(--display)}
+</style>
+<footer class="contact" id="contact">
+  <div class="in">
+    <h2>Let’s make<br>them smile.</h2>
+    <p>프로젝트 제안이나 협업 문의는 메일로 부탁드립니다.</p>
+    <a class="mail" href="mailto:slad0110@naver.com">slad0110@naver.com</a><button type="button" class="copy" id="cp">메일 주소 복사</button>
+    <div class="foot">© 2026 Yang Yoonji. All rights reserved.</div>
+  </div>
+</footer>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-label="이미지 크게 보기"><img alt=""></div>
+
+<script>
+(function(){
+  var G={
+    ono:[["Problem"],["Persona"],["Solution"],["Branding"],["App · 홈, 쇼핑, 커뮤니티, 리워드"],["App · AI 사진 시착"],["Website · 웹캠 온라인 시착 스튜디오"],["Promotion video · 스토리보드 컷"]],
+    elite:[["Problem"],["Persona"],["Solution"],["Branding"],["App · 학습, 커뮤니티, 리워드"],["App · 수업 구매와 AI 관리"],["Website · AI 학습 도우미 엘리"]],
+    duck:[["Synopsis"],["Animation"],["Game"],["Promotion video · 컷"],["Character · Ducky 덕키"],["Character · Chiny 치니"]],
+    sony:[["Synopsis · 컬러 렌더링"],["Video · 프로모션 컷"]]
+  };
+  var lb=document.getElementById("lb"),lbi=lb.querySelector("img");
+  function open(src,alt){lbi.src=src;lbi.alt=alt;lb.classList.add("on")}
+  function close(){lb.classList.remove("on");lbi.removeAttribute("src")}
+  lb.addEventListener("click",close);
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+  document.querySelectorAll(".proj").forEach(function(p){
+    var id=p.id,box=p.querySelector(".gal"),items=G[id];if(!box||!items)return;
+    var bar=document.createElement("div");bar.className="gal-bar";
+    var t=document.createElement("span");t.textContent=box.getAttribute("data-label")+" · 옆으로 넘겨 보세요";
+    var b=document.createElement("div");b.className="gal-btns";
+    var prev=document.createElement("button"),next=document.createElement("button");
+    prev.type=next.type="button";prev.textContent="←";next.textContent="→";
+    prev.setAttribute("aria-label","이전 이미지");next.setAttribute("aria-label","다음 이미지");
+    b.appendChild(prev);b.appendChild(next);bar.appendChild(t);bar.appendChild(b);
+    var sc=document.createElement("div");sc.className="scroller";sc.tabIndex=0;
+    sc.setAttribute("role","region");sc.setAttribute("aria-label",box.getAttribute("data-label"));
+    items.forEach(function(it,i){
+      var f=document.createElement("figure"),im=document.createElement("img");
+      im.src="img/"+id+"-"+(i+1)+".jpg";im.alt=it[0];im.loading="lazy";
+      im.addEventListener("click",function(){open(im.src,im.alt)});
+      var c=document.createElement("figcaption");c.textContent=it[0];
+      f.appendChild(im);f.appendChild(c);sc.appendChild(f);
+    });
+    function step(d){var w=sc.firstElementChild?sc.firstElementChild.getBoundingClientRect().width+16:600;sc.scrollBy({left:d*w,behavior:"smooth"})}
+    prev.addEventListener("click",function(){step(-1)});next.addEventListener("click",function(){step(1)});
+    sc.addEventListener("keydown",function(e){if(e.key==="ArrowRight"){e.preventDefault();step(1)}if(e.key==="ArrowLeft"){e.preventDefault();step(-1)}});
+    box.appendChild(bar);box.appendChild(sc);
+  });
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var eyes=document.querySelector(".eyes");
+  if(eyes){
+    var es=[].slice.call(eyes.querySelectorAll(".e"));
+    var look=function(x,y){
+      var r=eyes.getBoundingClientRect();
+      es.forEach(function(g){
+        var cx=+g.getAttribute("data-cx"),cy=36;
+        var dx=x-(r.left+r.width*cx/158),dy=y-(r.top+r.height*cy/72);
+        var d=Math.sqrt(dx*dx+dy*dy)||1,m=Math.min(5,d/40),pu=g.querySelector(".pu"),hl=g.querySelector(".hl");
+        var ox=dx/d*m,oy=dy/d*m;
+        pu.setAttribute("cx",cx+ox);pu.setAttribute("cy",cy+oy);
+        hl.setAttribute("cx",cx+ox-3.5);hl.setAttribute("cy",cy+oy-3.5);
+      });
+    };
+    window.addEventListener("pointermove",function(e){look(e.clientX,e.clientY)},{passive:true});
+    var blink=function(){eyes.classList.add("blink");setTimeout(function(){eyes.classList.remove("blink")},170)};
+    var mk=document.querySelector(".mark");
+    mk.addEventListener("click",function(){blink();mk.classList.add("happy");setTimeout(function(){mk.classList.remove("happy")},1200)});
+    if(!reduce)setInterval(blink,4200);
+  }
+  var fb=[].slice.call(document.querySelectorAll(".f")),ps=[].slice.call(document.querySelectorAll(".proj"));
+  fb.forEach(function(b){b.addEventListener("click",function(){
+    var f=b.getAttribute("data-f");
+    fb.forEach(function(x){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});
+    ps.forEach(function(p){p.hidden=f!=="all"&&p.getAttribute("data-cat")!==f});
+  })});
+  var cp=document.getElementById("cp");
+  if(cp)cp.addEventListener("click",function(){
+    var done=function(t){cp.textContent=t;setTimeout(function(){cp.textContent="메일 주소 복사"},1800)};
+    try{navigator.clipboard.writeText("slad0110@naver.com").then(function(){done("복사됨")},function(){done("직접 복사해 주세요")})}catch(e){done("직접 복사해 주세요")}
+  });
+})();
+</script>
+</body>
+</html>
